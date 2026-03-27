@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio2</title>
+</head>
+<body>
+    <script>
+
+        function calcularPropina(cuenta, porcentaje) {
+        if (porcentaje < 0) {
+            return "Porcentaje inválido";
+        }
+
+        let propina = cuenta * (porcentaje / 100);
+        let total = cuenta + propina;
+
+        return "Propina: $" + propina + " | Total a pagar: $" + total;
+        }
+
+        console.log(calcularPropina(80000, 10)); 
+        console.log(calcularPropina(90000, 15));  
+        console.log(calcularPropina(30000, -10)); 
+    </script>
+</body>
+</html>

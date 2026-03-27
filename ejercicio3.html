@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio3</title>
+</head>
+<body>
+    <script>
+        function contarVocales(texto) {
+        let textoMinusculas = texto.toLowerCase();
+        let contador = 0;
+
+        for (let i = 0; i < textoMinusculas.length; i++) {
+            let letra = textoMinusculas[i];
+
+            if (letra === "a" || letra === "e" || letra === "i" || letra === "o" || letra === "u") {
+            contador++;
+            }
+        }
+
+        return "La palabra tiene " + contador + " vocales";
+        }
+
+
+        console.log(contarVocales("el zapato"));   
+        console.log(contarVocales("sergio el mejor"));   
+        console.log(contarVocales("petro"));  
+    </script>
+</body>
+</html>

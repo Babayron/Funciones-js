@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ejercicio1</title>
+</head>
+<body>
+    <script>
+        function saludar(nombre, momento) {
+        if (momento === "mañana") {
+            return "¡Buenos días, " + nombre + "!";
+        } else if (momento === "tarde") {
+            return "¡Buenas tardes, " + nombre + "!";
+        } else if (momento === "noche") {
+            return "¡Buenas noches, " + nombre + "!";
+        } else {
+            return "¡Hola, " + nombre + "!";
+        }
+        }
+
+        console.log(saludar("Bayron", "noche")); 
+        console.log(saludar("Sara", "tarde"));   
+        console.log(saludar("Luisa", "noche"));    
+    </script>
+</body>
+</html>
